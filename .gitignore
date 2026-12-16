@@ -54,3 +54,4 @@ dkms.conf
 # debug information files
 *.dwo
 ejemplos iteracion/ciclos_basicos
+ejemplos iteracion/ciclos_rusticos
